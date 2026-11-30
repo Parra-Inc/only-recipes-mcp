@@ -4,7 +4,7 @@
   "title": "Only Recipes",
   "description": "Save, search and import recipes, manage grocery lists and plan meals in Only Recipes.",
   "websiteUrl": "https://onlyrecipes.app/ai/mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",
