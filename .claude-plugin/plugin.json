@@ -1,0 +1,11 @@
+{
+  "name": "only-recipes",
+  "version": "1.0.0",
+  "description": "Save, search and import recipes, manage grocery lists and plan meals in Only Recipes.",
+  "author": { "name": "Parra", "url": "https://onlyrecipes.app" },
+  "homepage": "https://onlyrecipes.app/ai/mcp",
+  "repository": "https://github.com/Parra-Inc/only-recipes-mcp",
+  "license": "MIT",
+  "keywords": ["recipes", "cooking", "grocery list", "meal planning", "food"],
+  "mcpServers": "./.mcp.json"
+}

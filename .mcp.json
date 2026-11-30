@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "only-recipes": {
+      "type": "http",
+      "url": "https://onlyrecipes.app/mcp/claude"
+    }
+  }
+}

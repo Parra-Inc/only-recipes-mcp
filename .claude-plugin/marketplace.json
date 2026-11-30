@@ -1,0 +1,14 @@
+{
+  "name": "only-recipes",
+  "owner": { "name": "Parra", "url": "https://onlyrecipes.app" },
+  "plugins": [
+    {
+      "name": "only-recipes",
+      "source": "./",
+      "description": "Save, search and import recipes, manage grocery lists and plan meals in Only Recipes.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "homepage": "https://onlyrecipes.app/ai/mcp"
+    }
+  ]
+}
