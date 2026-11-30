@@ -1,0 +1,11 @@
+{
+  "name": "only-recipes",
+  "version": "1.0.0",
+  "description": "Save, search and import recipes, manage grocery lists and plan meals in Only Recipes.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "only-recipes": {
+      "httpUrl": "https://onlyrecipes.app/mcp"
+    }
+  }
+}
